@@ -1,0 +1,21 @@
+{
+    "_Type": "Action.Type.ODataService.UpdateEntity",
+    "Target": {
+        "EntitySet": "Mitigations",
+        "Service": "/ManageRisk/Services/RiskManagementService.service",
+        "ReadLink": "{@odata.readLink}"
+    },
+    "Properties": {
+        "description": "#Page:Mitigations_Edit/#Control:description/#Value",
+        "owner": "#Page:Mitigations_Edit/#Control:owner/#Value",
+        "timeline": "#Page:Mitigations_Edit/#Control:timeline/#Value",
+        "createdAt": "#Page:Mitigations_Edit/#Control:createdAt/#Value",
+        "createdBy": "#Page:Mitigations_Edit/#Control:createdBy/#Value"
+    },
+    "UpdateLinks": [],
+    "ActionResult": {
+        "_Name": "update"
+    },
+    "OnSuccess": "/ManageRisk/Actions/UpdateEntitySuccessMessage.action",
+    "OnFailure": "/ManageRisk/Actions/UpdateEntityFailureMessage.action"
+}

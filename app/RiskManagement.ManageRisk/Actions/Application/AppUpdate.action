@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/ManageRisk/Rules/Application/AppUpdateFailure.js",
+    "OnSuccess": "/ManageRisk/Rules/Application/AppUpdateSuccess.js"
+}

@@ -1,0 +1,9 @@
+{
+    "Service": "/ManageRisk/Services/RiskManagementService.service",
+    "_Type": "Action.Type.ODataService.Initialize",
+    "ShowActivityIndicator": true,
+    "OnFailure": "/ManageRisk/Actions/RiskManagementService/Service/InitializeOnlineFailureMessage.action",
+    "ActionResult": {
+        "_Name": "init"
+    }
+}
